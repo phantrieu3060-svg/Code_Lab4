@@ -1,0 +1,11 @@
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\bin\Debug\Bai04.exe.config
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\bin\Debug\Bai04.exe
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\bin\Debug\Bai04.pdb
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.csproj.AssemblyReference.cache
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.Form1.resources
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.Properties.Resources.resources
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.csproj.GenerateResource.cache
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.csproj.CoreCompileInputs.cache
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.exe
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.pdb
+D:\BAI_TAP\LAP_TRINH_TRUC_QUAN\Lab4\Bai04\obj\Debug\Bai04.exe.config
